@@ -1,0 +1,23 @@
+{
+  "extends": "astro/tsconfigs/strict",
+  "include": [
+    ".astro/types.d.ts",
+    "**/*"
+  ],
+  "exclude": [
+    "dist",
+    "dist-preview",
+    "node_modules",
+    ".tmp"
+  ],
+  "compilerOptions": {
+    "paths": {
+      "@template": [
+        "./src/templates/klassiek/Site.astro"
+      ],
+      "@site/*": [
+        "./site/*"
+      ]
+    }
+  }
+}
